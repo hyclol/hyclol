@@ -5,11 +5,39 @@
   <img alt="GitHub Stars" src="https://img.shields.io/github/stars/hyclol?affiliations=OWNER&amp;style=flat-square&amp;label=Stars&amp;color=CE8B22" />
   <img alt="Followers" src="https://img.shields.io/github/followers/hyclol?style=flat-square&amp;label=Followers&amp;color=087F8C" />
 </p>Tech Stack
+</p>
+
+<h2 align="center">⚡ Tech Stack</h2>
+
 <p align="center">
-  <img alt="Python, PyTorch, FastAPI, PostgreSQL, MySQL, Redis, Docker, Nginx, Linux, Git" src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,mysql,redis,docker,nginx,linux,git&amp;perline=10&amp;theme=dark" />
-</p>Area	Technologies
-AI Agents	LangGraph · LangChain · MCP
-RAG	Milvus · BGE-M3 · BM25 · Reranker
-Fine-tuning	PyTorch · Transformers · PEFT · LoRA
-Backend	Python · FastAPI · PostgreSQL · MySQL · Redis
-DevOps	Docker · Nginx · Linux · Git
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,mysql,redis,docker,nginx,linux,git&theme=dark" />
+</p>
+
+<br>
+
+<table align="center">
+  <tr>
+    <th>Category</th>
+    <th>Technologies</th>
+  </tr>
+  <tr>
+    <td>🤖 AI Agents</td>
+    <td>LangGraph · LangChain · MCP</td>
+  </tr>
+  <tr>
+    <td>📚 RAG</td>
+    <td>Milvus · BGE-M3 · BM25 · Reranker</td>
+  </tr>
+  <tr>
+    <td>🧠 Fine-tuning</td>
+    <td>PyTorch · Transformers · PEFT · LoRA</td>
+  </tr>
+  <tr>
+    <td>⚙️ Backend</td>
+    <td>Python · FastAPI · PostgreSQL · MySQL · Redis</td>
+  </tr>
+  <tr>
+    <td>🚀 DevOps</td>
+    <td>Docker · Nginx · Linux · Git</td>
+  </tr>
+</table>
